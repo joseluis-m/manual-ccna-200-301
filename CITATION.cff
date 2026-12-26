@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si este manual resulta útil, puede citarse así."
+title: "CCNA 200-301 v2.0. Manual de estudio, prácticas y simulacros"
+version: "Primera edición"
+date-released: 2026-12-25
+license: CC-BY-NC-SA-4.0
+authors:
+  - family-names: "Moreno Rodríguez"
+    given-names: "José Luis"
+preferred-citation:
+  type: book
+  title: "CCNA 200-301 v2.0. Manual de estudio, prácticas y simulacros"
+  authors:
+    - family-names: "Moreno Rodríguez"
+      given-names: "José Luis"
+  edition: "1.ª ed."
+  year: 2026
+  month: 12
+  languages:
+    - es
